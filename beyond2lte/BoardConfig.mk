@@ -15,7 +15,7 @@ TARGET_BOARD_PLATFORM := exynos9820
 BOARD_KERNEL_CMDLINE := androidboot.hardware=exynos9820
 
 # Display
-TW_Y_OFFSET := 150
-TW_H_OFFSET := -150
+TW_Y_OFFSET := 0
+TW_H_OFFSET := 0
 
 include $(DEVICE_PATH)/BoardConfig.mk

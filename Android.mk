@@ -7,7 +7,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter beyond0lte beyond1lte beyond2lte beyondx,$(TARGET_DEVICE)),)
+ifneq ($(filter beyond1lte beyond2lte,$(TARGET_DEVICE)),)
 include $(call all-makefiles-under,$(LOCAL_PATH))
 include $(CLEAR_VARS)
 endif
