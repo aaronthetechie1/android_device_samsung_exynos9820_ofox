@@ -18,11 +18,12 @@ Based on [ExtremeXT/android_device_samsung_exynos9820](https://github.com/Extrem
 ## Changes over ExtremeTWRP
 
 - Configured OrangeFox `fox_12.1` build flags in `vendorsetup.sh`:
-  - `OF_SCREEN_H=2280`, `OF_STATUS_H=112`, `OF_HIDE_NOTCH=1` (correct 1:1 scaling on 1080×2280 and 1440×3040 panels)
+  - `OF_SCREEN_H=2280`, `OF_STATUS_H=144`, `OF_HIDE_NOTCH=0`, `OF_STATUS_INDENT_LEFT=48`, `OF_STATUS_INDENT_RIGHT=155`, `OF_CLOCK_POS=0` (1:1 scaling and status bar centred beside the punch-hole cutout)
   - `OF_FLASHLIGHT_ENABLE=1`, `OF_FL_PATH1="/sys/class/camera/flash/rear_flash"`
   - `OF_USE_LZMA_COMPRESSION=1`, `OF_USE_MAGISKBOOT=1`, `OF_USE_MAGISKBOOT_FOR_ALL_PATCHES=1`, `FOX_ENABLE_APP_MANAGER=1`
   - `OF_SKIP_FBE_DECRYPTION=1`
 - Switched `TARGET_RECOVERY_PIXEL_FORMAT` to `RGBX_8888` in `BoardConfig.mk`
+- Set `TW_Y_OFFSET := 0` and `TW_H_OFFSET := 0` in `beyond1lte/BoardConfig.mk` so the status bar renders beside the cutout
 - Added two required `bootable/recovery` patches in `patches/` (applied via `./apply_patches.sh`):
   1. `0001-minuitwrp-Use-RGBA_8888-for-Exynos-9820-fbdev.patch` — fixes red/blue colour inversion on Exynos 9820 `fb0`
   2. `0002-gui-Support-direct-sysfs-file-for-OF_FL_PATH1.patch` — allows writing directly to `/sys/class/camera/flash/rear_flash` (Samsung `s2mpb02-led`)
