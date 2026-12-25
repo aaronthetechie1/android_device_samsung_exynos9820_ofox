@@ -1,0 +1,25 @@
+
+
+OrangeFox Recovery Credits
+--------------------------
+
+* TWRP Team
+* The Posy - for cursor
+
+== R12 interface refresh ==
+* fordownloads
+* Ctapchuk
+* MrYacha
+
+== For donating ==
+* GitLab.com
+* JetBrains
+* ua-hosting.company
+
+* Our maintainers
+* Our testers who test many builds per day
+* Our users and community
+
+== Exynos 9820 / 9825 Port ==
+* aaronthetechie1 - OrangeFox R12.0 maintainer
+* ExtremeXT - ExtremeTWRP base device tree and recovery kernel
